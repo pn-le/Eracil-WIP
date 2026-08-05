@@ -17,6 +17,11 @@ Every mainstream stylus makes erasing a *mode* — double-tap gestures that misf
 | [Product concept](docs/product-concept.md) | Original concept doc (pre-EMR decision — superseded by the PRD where they conflict) |
 | [Pitch deck](docs/pitch/Pencil2_Pitch.pptx) | 10-slide pitch (New Venture Competition) |
 | [Mockup](docs/assets/mockup.svg) | Product mockup |
+| [M0 prototype plan](docs/m0-prototype-plan.md) | Teardown checklist, shell targets, host test matrix, "flip just works" test script |
+
+## Code
+
+- [`web/`](web/) — M1 landing page + waitlist (Next.js, Tailwind, shadcn/ui, Supabase). See [web/README.md](web/README.md) to run it.
 
 ## Status
 
